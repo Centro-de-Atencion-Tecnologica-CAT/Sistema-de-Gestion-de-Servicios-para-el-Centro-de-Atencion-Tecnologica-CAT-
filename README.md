@@ -6,12 +6,12 @@ Este proyecto desarrolla un **sistema centralizado** para registrar, asignar y d
 
 ---
 
-## 🎯 Objetivo del Sistema
+## Objetivo del Sistema
 Implementar una plataforma que permita gestionar incidencias de manera eficiente, con control de estados, prioridades, técnicos asignados y reportes.
 
 ---
 
-## ✨ Funcionalidades Principales
+## Funcionalidades Principales
 - Registro de solicitudes de soporte técnico.  
 - Asignación de solicitudes a técnicos.  
 - Gestión de estados: *pendiente, en proceso, resuelto, cerrado*.  
@@ -23,7 +23,7 @@ Implementar una plataforma que permita gestionar incidencias de manera eficiente
 
 ---
 
-## 👥 Usuarios del Sistema
+## Usuarios del Sistema
 - **Estudiantes**  
 - **Docentes**  
 - **Administrativos**  
@@ -32,13 +32,5 @@ Implementar una plataforma que permita gestionar incidencias de manera eficiente
 
 ---
 
-## 🛠️ Tecnologías (por definir o usar)
-- Backend: Python (Flask / FastAPI / Django) o Node.js  
-- Frontend: HTML / CSS / JS (o React, Vue, Angular)  
-- Base de datos: PostgreSQL / MySQL / SQLite  
-- Control de versiones: Git y GitHub  
-- Metodología: Scrum
-
-> Puedes ajustar estas tecnologías según lo que decidan en el proyecto.
 
 ---
